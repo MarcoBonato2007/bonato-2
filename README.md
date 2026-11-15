@@ -1,7 +1,7 @@
 # bonato-2
-Currently the v1 architecture (which only dealt with core, unprivileged, non-system instructions) is finished, and passes all tests. 
+The v1 architecture is an implementation of an unpriviliged RV32I RISC-V core, without system instructions. It is finished and passes all tests, currently being ported over to my Basys 3 [here](https://github.com/MarcoBonato2007/bonasys3).
 
-The v2 architecture (implementing Zicsr and the machine-level ISA) is a work in progress (although I doubt it will be finished anytime soon).
+The v2 (implementing Zicsr and the machine-level ISA and v3 (adding controllers for GPIO, interrupts, etc.) architectures are possible future additions, but I currently have no plans of getting started with them.
 
 ## The v1 architecture
 
