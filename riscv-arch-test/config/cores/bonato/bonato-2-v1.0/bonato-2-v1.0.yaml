@@ -3,14 +3,14 @@
 # Copyright (c) 2026, 10xEngineers, Harvey Mudd College and Eclipse Foundation
 # SPDX-License-Identifier: Apache-2.0 WITH SHL-2.1
 
-# UDB Architecture Configuration for the bonato-2 v1 core
+# UDB Architecture Configuration for the bonato-2 v1.0 core
 # Note: this was originally copied from CV32E20, then minimized as much as possible
 ---
 $schema: config_schema.json#
 kind: architecture configuration
 type: fully configured
-name: bonato-2-v1
-description: bonato-2 v1 architecture by Marco Bonato
+name: bonato-2-v1.0
+description: bonato-2 v1.0 architecture by Marco Bonato
 implemented_extensions:
   - { name: I, version: "= 2.1" }
   - { name: Sm, version: "= 1.12.0" }
